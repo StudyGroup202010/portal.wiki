@@ -2,15 +2,16 @@
 
 - [アプリケーション構成](#アプリケーション構成)
 - [セキュリティ](#セキュリティ)
-- [ブランチ運用ルール](#ブランチ運用ルール)
-- [デプロイ](#デプロイ)
-- [開発の進め方](#開発の進め方) 
 - [環境について](https://github.com/StudyGroup202010/portal/wiki/環境について)
 - [環境構築手順](https://github.com/StudyGroup202010/portal/wiki/環境について#環境構築手順)
 - [ＩＤＥの補足](https://github.com/StudyGroup202010/portal/wiki/環境について#IDEの補足)  
-- [ＲＤＢの補足](https://github.com/StudyGroup202010/portal/wiki/環境について#RDBの補足)  
-- [開発規約](https://github.com/StudyGroup202010/portal/wiki/開発規約) 
-- [ＳＱＬスタイルガイド](https://github.com/StudyGroup202010/portal/wiki/ＳＱＬスタイルガイド) 
+- [ＲＤＢの補足](https://github.com/StudyGroup202010/portal/wiki/環境について#RDBの補足) 
+- [デプロイ](#デプロイ)
+- ルール／規約など
+  - [開発の進め方](#開発の進め方) 
+  - [ブランチ運用ルール](#ブランチ運用ルール) 
+  - [開発規約](https://github.com/StudyGroup202010/portal/wiki/開発規約) 
+  - [ＳＱＬスタイルガイド](https://github.com/StudyGroup202010/portal/wiki/ＳＱＬスタイルガイド) 
 
 
 ## アプリケーション構成
@@ -54,6 +55,20 @@ com
   * パスワード有効期限設定（指定有効期限を超えたら再設定を促します）  
   * 管理者によるアカウントの停止  
 
+
+## デプロイ
+Heroku（https://jp.heroku.com/home ）にデプロイします。    
+　⇒参考（https://qiita.com/sho7650/items/ebd87c5dc2c4c7abb8f0　)  
+　　※準備２以降が該当します。  
+　　※Herokuに作成したアプリケーションにBuildpacks(java)を追加する必要があります。  
+
+　デプロイ後のURL　⇒　https://portalemd.herokuapp.com/  
+ 
+
+## 開発の進め方  
+１．開発基盤の整理（共通部品やひな形など開発に必要なものを揃えます）:point_left:イマココ  
+２．業務機能開発（業務で使う画面などを開発します）  
+
  
 ## ブランチ運用ルール  
 ブランチ運用ルールはGitHubFlowにします。（https://engineer-life.dev/git-operation-rule/)  
@@ -86,15 +101,3 @@ com
 ４．管理者のレビューが済んだら、管理者がmasterブランチにマージします。  
 
 
-## デプロイ
-Heroku（https://jp.heroku.com/home ）にデプロイします。    
-　⇒参考（https://qiita.com/sho7650/items/ebd87c5dc2c4c7abb8f0　)  
-　　※準備２以降が該当します。  
-　　※Herokuに作成したアプリケーションにBuildpacks(java)を追加する必要があります。  
-
-　デプロイ後のURL　⇒　https://portalemd.herokuapp.com/  
- 
-
-## 開発の進め方  
-１．開発基盤の整理（共通部品やひな形など開発に必要なものを揃えます）:point_left:イマココ  
-２．業務機能開発（業務で使う画面などを開発します）  
