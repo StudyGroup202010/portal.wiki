@@ -9,10 +9,10 @@
 - [環境構築手順](#環境構築手順)
 - [ＩＤＥの補足](#IDEの補足)  
 - [ＲＤＢの補足](#RDBの補足)  
+- [開発規約](#開発規約) 
 
 
 ## アプリケーション構成
--------
 com   
  └ portal  
 　　├ z  ・・・　全体の共通機能  
@@ -47,7 +47,6 @@ com
  
 
 ## セキュリティ  
--------
 * セキュリティ関連機能について以下の実装がされています。
   * ログインパスワード認証  
   * パスワードロック機能（指定回数間違えた場合、ログインできなくなります。）  
@@ -56,7 +55,6 @@ com
 
  
 ## ブランチ運用ルール  
--------
 ブランチ運用ルールはGitHubFlowにします。（https://engineer-life.dev/git-operation-rule/)  
 
 （イメージ）   
@@ -88,7 +86,6 @@ com
 
 
 ## デプロイ
--------
 Heroku（https://jp.heroku.com/home ）にデプロイします。    
 　⇒参考（https://qiita.com/sho7650/items/ebd87c5dc2c4c7abb8f0　)  
 　　※準備２以降が該当します。  
@@ -98,13 +95,11 @@ Heroku（https://jp.heroku.com/home ）にデプロイします。
  
 
 ## 開発の進め方  
--------  
 １．開発基盤の整理（共通部品やひな形など開発に必要なものを揃えます）:point_left:イマココ  
 ２．業務機能開発（業務で使う画面などを開発します）  
 
 
 ## 環境
--------
 * git (ギット)
   * Git for Windows (https://gitforwindows.org/)
   * TortoiseGit (トータスギット) (https://tortoisegit.org/) (Language Packsも必要です）
@@ -132,7 +127,6 @@ Heroku（https://jp.heroku.com/home ）にデプロイします。
   
 
 ## 環境構築手順
--------
 １．GitHubアカウントを作成し、自PCにgitツールをインストールします。  
 　　⇒アカウント参考（https://note.com/snmal_jp/n/n3ef510a8181e )  
 　　⇒ツール参考（https://qiita.com/SkyLaptor/items/6347f38c8c010f4d5bd2  )  
@@ -166,7 +160,6 @@ Heroku（https://jp.heroku.com/home ）にデプロイします。
   
 
 ## IDEの補足
--------
 １．propertiesファイルで日本語を入力すると文字化けします。  
 　　　⇒文字化け対策（https://dolphinpg.net/program/java-spring-propertiesmojibake/ ）  
 ２．ＤＢの接続情報は環境変数で登録しておきます。  
@@ -185,7 +178,64 @@ Heroku（https://jp.heroku.com/home ）にデプロイします。
 
 
 ## RDBの補足
--------
 １．ＲＤＢに関する実装は、environmentフォルダのスクリプトで行います。  
 ２．ＤＢの設定内容は「CREATEDATABASE.sql」に記載しています。 
+
+
+## 開発規約
+
+## Overview  
+チームでシステムを開発する上で、みんなの共通認識としたい規約や基準など。  
+開発標準を定めておくことで、システム全体での統一感を生み出し、開発しやすさ、保守のしやすさを実現してくれます。 
+
+目次
+-------
+#### [・アプリケーションのレイヤーについて](#アプリケーションのレイヤーについて-1)
+#### [・例外について](#例外について-1)
+#### [・ログについて](#ログについて-1)
+#### [・アプリケーション内定数について](#アプリケーション内定数について-1)
+#### [・データベースについて](#データベースについて-1)
+#### [・コミットについて](#コミットについて-1)
+
+アプリケーションのレイヤーについて
+-------
+* view　⇒　controller　⇒　service　⇒（logic）⇒　repository　⇒　DB  
+  * この矢印の流れを守ってください。例えば、logicからservice、controllerからrepositoryを呼ばないなど。  
+  * commonから個別機能を呼ばない。zから他のアプリを呼ばない。  
+
+例外について
+-------
+* 例外はGlobalControllAdviceにて全体で例外を拾うようにしています。(com\portal\z\common\controller)  
+  なので、原則として個々のクラス内で例外を拾う処理は記述しなくても大丈夫です。  
+  業務的に必要がある場合のみ、記述してください。  
+  
+ログについて
+-------
+* ログはAspectにて、メソッドの開始と終了時に統一して出力するようにしています。(com\portal\z\common\aspect)   
+* 必要に応じてSlf4jを使ってログを出力してください。  
+
+アプリケーション内定数について
+-------
+* ログイン失敗回数の最大値など、アプリケーションで使う定数については、  
+  「環境マスタ」でデータとして持つようにしています。  
+  定数を使いたいときは、できるだけコード内に直書きせず、環境マスタの使用を検討してください。  
+* 指定した環境ＩＤに対する環境値が数字の時は、selectIntOneを使うようにしてください。
+
+```
+例）環境ＩＤ「PASS_UPDATE_NXT」が数字しかとらない時
+  Env env = envService.selectIntOne("PASS_UPDATE_NXT");
+  if (env != null ) {
+    PASS_UPDATE_NXT = Integer.parseInt(env.getEnv_txt());
+  }
+  ⇒仮にselectOneを使うとしたら、環境値の値が数字かどうか確認する必要があるので、その部分を共通化した形となります。
+```
+  
+データベースについて
+-------
+* ＳＱＬを実装するときは、できるだけ[ＳＱＬスタイルガイド](https://github.com/StudyGroup202010/portal/blob/main/スタイルガイド（ＳＱＬ）.md)に従ってください。  
+
+コミットについて
+-------
+コミットするときには、以下の点に注意しましょう。  
+[git commit するまえに考えるべき10のこと](https://hiroki.jp/2012/09/05/5523/)  
 
