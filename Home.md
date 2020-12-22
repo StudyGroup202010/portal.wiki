@@ -10,7 +10,7 @@
 - [ＩＤＥの補足](https://github.com/StudyGroup202010/portal/wiki/環境について#IDEの補足)  
 - [ＲＤＢの補足](https://github.com/StudyGroup202010/portal/wiki/環境について#RDBの補足)  
 - [開発規約](https://github.com/StudyGroup202010/portal/wiki/開発規約) 
-- [ＳＱＬスタイルガイド](https://github.com/StudyGroup202010/portal/wiki/#SQLスタイルガイド) 
+- [ＳＱＬスタイルガイド](https://github.com/StudyGroup202010/portal/wiki/ＳＱＬスタイルガイド) 
 
 
 ## アプリケーション構成
