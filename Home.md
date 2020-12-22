@@ -5,8 +5,8 @@
 - [デプロイ](#デプロイ)
 - [環境について](https://github.com/StudyGroup202010/portal/wiki/環境について)
   - [環境構築手順](https://github.com/StudyGroup202010/portal/wiki/環境について#環境構築手順)
-  - [ＩＤＥの補足](https://github.com/StudyGroup202010/portal/wiki/環境について#IDEの補足)  
   - [ＲＤＢの補足](https://github.com/StudyGroup202010/portal/wiki/環境について#RDBの補足) 
+  - [ＩＤＥの補足](https://github.com/StudyGroup202010/portal/wiki/環境について#IDEの補足)  
 - ルール／規約など
   - [開発の進め方](#開発の進め方) 
   - [ブランチ運用ルール](#ブランチ運用ルール) 
