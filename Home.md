@@ -1,12 +1,12 @@
-# Home
+## Home
 
-- [環境構築手順](#環境構築手順-1)  
+- [環境構築手順](#環境構築手順-1)
 - [ＩＤＥの補足](#ＩＤＥの補足-1)  
 - [ＲＤＢの補足](#ＲＤＢの補足-1)  
 
 
 
-# 環境構築手順
+## 環境構築手順
 -------
 １．GitHubアカウントを作成し、自PCにgitツールをインストールします。  
 　　⇒アカウント参考（https://note.com/snmal_jp/n/n3ef510a8181e )  
@@ -39,7 +39,7 @@
 　　※インポートするときの「ルートディレクトリ」は、クローンした「portal」フォルダを指定してください。  
 　　※ログインユーザ「administrator」の初期パスワードは「admin」です。  
   
-# ＩＤＥの補足
+## ＩＤＥの補足
 -------
 １．propertiesファイルで日本語を入力すると文字化けします。  
 　　　⇒文字化け対策（https://dolphinpg.net/program/java-spring-propertiesmojibake/ ）  
@@ -57,7 +57,7 @@
 ３．タブはスペース４文字で置きかえます。また、インデントもスペース４文字で揃えます。   
 　　　⇒参考 （https://www.ipentec.com/document/software-eclipse-tab-width-and-tab-replace-to-space ）
 
-# ＲＤＢの補足
+## ＲＤＢの補足
 -------
 １．ＲＤＢに関する実装は、environmentフォルダのスクリプトで行います。  
 ２．ＤＢの設定内容は「CREATEDATABASE.sql」に記載しています。  
