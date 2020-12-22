@@ -1,8 +1,11 @@
+## 目次
+
 - [アプリケーション構成](#アプリケーション構成)
 - [セキュリティ](#セキュリティ)
 - [ブランチ運用ルール](#ブランチ運用ルール)
 - [デプロイ](#デプロイ)
 - [開発の進め方](#開発の進め方) 
+- [環境](#環境)
 - [環境構築手順](#環境構築手順)
 - [ＩＤＥの補足](#IDEの補足)  
 - [ＲＤＢの補足](#RDBの補足)  
@@ -99,6 +102,34 @@ Heroku（https://jp.heroku.com/home ）にデプロイします。
 １．開発基盤の整理（共通部品やひな形など開発に必要なものを揃えます）:point_left:イマココ  
 ２．業務機能開発（業務で使う画面などを開発します）  
 
+
+## 環境
+-------
+* git (ギット)
+  * Git for Windows (https://gitforwindows.org/)
+  * TortoiseGit (トータスギット) (https://tortoisegit.org/) (Language Packsも必要です）
+  * MAC用はこちら　⇒　github desktop(https://ferret-plus.com/8498?page=3 ) 
+* JDK
+  * Adopt Open JDK 11  (https://adoptopenjdk.net/) 
+* RDB  
+  * PostgreSQL 12.4 (https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
+* IDE
+  * Spring Tool Suite 4.4.6.2 (https://spring.io/tools) ※Spring Tools 4 for Eclipseがお勧めです。  
+* FrameWork
+  * Spring（https://spring.pleiades.io/ ）  
+* RDBアクセス
+  * JDBC、MyBatis (マイバティス) （https://mybatis.org/mybatis-3/ja/ ）  
+* CSS
+  * Bootstrap (ブートストラップ) （https://getbootstrap.jp/docs/4.2/getting-started/introduction/ ）  
+* HTML テンプレートエンジン
+  * Thymeleaf (タイムリーフ) （https://www.thymeleaf.org/doc/tutorials/3.0/usingthymeleaf_ja.html ）  
+* Build
+  * Maven (メイベン)
+* データベース設計
+  * X-TEAモデラー（ http://dbc.in.coocan.jp/xead.html )  
+* その他
+  * Lombok (ロンボック/ロンボク) (https://projectlombok.org/download)
+  
 
 ## 環境構築手順
 -------
