@@ -1,8 +1,8 @@
 ## 目次
 
-- [アプリケーション構成](#アプリケーション構成)
-- [セキュリティ](#セキュリティ)
-- [デプロイ](#デプロイ)
+- [アプリケーション構成](https://github.com/StudyGroup202010/portal/wiki/アプリケーション構成#アプリケーション構成)
+- [セキュリティ](https://github.com/StudyGroup202010/portal/wiki/アプリケーション構成#セキュリティ)
+- [デプロイ](https://github.com/StudyGroup202010/portal/wiki/アプリケーション構成#デプロイ)
 - [環境について](https://github.com/StudyGroup202010/portal/wiki/環境について)
   - [環境構築手順](https://github.com/StudyGroup202010/portal/wiki/環境について#環境構築手順)
   - [ＲＤＢの補足](https://github.com/StudyGroup202010/portal/wiki/環境について#RDBの補足) 
