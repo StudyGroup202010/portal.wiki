@@ -8,8 +8,8 @@
   - [ＲＤＢの補足](https://github.com/StudyGroup202010/portal/wiki/環境について#RDBの補足) 
   - [ＩＤＥの補足](https://github.com/StudyGroup202010/portal/wiki/環境について#IDEの補足)  
 - ルール／規約など
-  - [開発の進め方](#開発の進め方) 
-  - [ブランチ運用ルール](#ブランチ運用ルール) 
+  - [開発の進め方](https://github.com/StudyGroup202010/portal/wiki/アプリケーション構成#開発の進め方) 
+  - [ブランチ運用ルール](https://github.com/StudyGroup202010/portal/wiki/アプリケーション構成#ブランチ運用ルール) 
   - [開発規約](https://github.com/StudyGroup202010/portal/wiki/開発規約) 
   - [ＳＱＬスタイルガイド](https://github.com/StudyGroup202010/portal/wiki/ＳＱＬスタイルガイド) 
 
