@@ -1,15 +1,15 @@
 ## 目次
 
 - [アプリケーション構成](wiki/アプリケーション構成#アプリケーション構成 )
-- [セキュリティ](https://github.com/StudyGroup202010/portal/wiki/アプリケーション構成#セキュリティ)
-- [デプロイ](https://github.com/StudyGroup202010/portal/wiki/アプリケーション構成#デプロイ)
-- [環境について](https://github.com/StudyGroup202010/portal/wiki/環境について)
-  - [環境構築手順](https://github.com/StudyGroup202010/portal/wiki/環境について#環境構築手順)
-  - [ＲＤＢの補足](https://github.com/StudyGroup202010/portal/wiki/環境について#RDBの補足) 
-  - [ＩＤＥの補足](https://github.com/StudyGroup202010/portal/wiki/環境について#IDEの補足)  
+- [セキュリティ](wiki/アプリケーション構成#セキュリティ)
+- [デプロイ](wiki/アプリケーション構成#デプロイ)
+- [環境について](wiki/環境について)
+  - [環境構築手順](wiki/環境について#環境構築手順)
+  - [ＲＤＢの補足](wiki/環境について#RDBの補足) 
+  - [ＩＤＥの補足](wiki/環境について#IDEの補足)  
 - ルール／規約など
-  - [開発の進め方](https://github.com/StudyGroup202010/portal/wiki/アプリケーション構成#開発の進め方) 
-  - [ブランチ運用ルール](https://github.com/StudyGroup202010/portal/wiki/アプリケーション構成#ブランチ運用ルール) 
-  - [開発規約](https://github.com/StudyGroup202010/portal/wiki/開発規約) 
-  - [ＳＱＬスタイルガイド](https://github.com/StudyGroup202010/portal/wiki/ＳＱＬスタイルガイド) 
+  - [開発の進め方](wiki/アプリケーション構成#開発の進め方) 
+  - [ブランチ運用ルール](wiki/アプリケーション構成#ブランチ運用ルール) 
+  - [開発規約](wiki/開発規約) 
+  - [ＳＱＬスタイルガイド](wiki/ＳＱＬスタイルガイド) 
 
