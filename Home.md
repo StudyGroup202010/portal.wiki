@@ -12,4 +12,5 @@
   - [ブランチ運用ルール](wiki/アプリケーション構成#ブランチ運用ルール) 
   - [開発規約](wiki/開発規約) 
   - [ＳＱＬスタイルガイド](wiki/ＳＱＬスタイルガイド) 
-
+- 設計書
+  - [StudyGroup202010/portal_docs](https://github.com/StudyGroup202010/portal_docs/tree/main/Docs)に置きました。
